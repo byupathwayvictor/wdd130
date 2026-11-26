@@ -3,18 +3,31 @@
     --primary-color: #055a05;
     /* forest green */
     --secondary-color: #f4a261;
-    /* warm Sand */
+    /* warm sand */
     --accent1-color: #264653;
-    /* dark slate Blue*/
+    /* dark slate blue */
     --accent2-color: #e9c46a;
     /* light golden yellow */
-    --heading-font: "times new roman", "Georgia", serif;
+    --heading-font: "Times New Roman", Georgia, serif;
     --body-font: Arial, Helvetica, sans-serif;
+}
+
+/* UNIVERSAL SELECTOR RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* GENERAL BODY */
+body {
+    font-family: var(--body-font);
 }
 
 /* HEADER */
 header {
-    display: flex;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
     align-items: center;
     justify-content: space-between;
     background-color: var(--primary-color);
@@ -27,6 +40,12 @@ header > img {
 }
 
 /* NAVIGATION */
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
 nav ul {
     display: flex;
     list-style: none;
@@ -102,12 +121,21 @@ article {
 /* HISTORY SECTION */
 .history {
     text-align: center;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
 }
 
 /* ADVENTURE SECTION */
 .adventures {
     text-align: center;
     min-height: 150px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+}
+
+/* SECONDARY COLOR */
+.history h2 {
+    color: var(--secondary-color);
 }
 
 /* FOOTER */
