@@ -213,8 +213,8 @@ footer {
 
 .map iframe {
     width: 100%;
-    border: none;
-    border-radius: 8px;
+    max-width: 600px;
+    border: 0;
 }
 
 /* EMPLOYEE PROFILES */
