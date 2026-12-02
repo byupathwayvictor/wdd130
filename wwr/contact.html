@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact RiverRush Rafting for information about our rafting adventures, reservations, and services. Meet our team and send us your questions.">
+    <meta name="author" content="Victor Chinaza Ekwuruibe">
+
+    <title>Contact Us | RiverRush Rafting</title>
+
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
+
+<body>
+
+    <header>
+        <img src="images/rafting-logo.jpg" alt="RiverRush Rafting Logo">
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <main class="contact-page">
+
+        <h1>Contact RiverRush Rafting</h1>
+
+        <p class="contact-intro">
+            We would love to hear from you! Contact us to learn more
+            about our rafting adventures, make reservations, or ask
+            any questions about our services.
+        </p>
+
+        <!-- Company Information -->
+        <section class="company-info">
+
+            <h2>Our Contact Information</h2>
+
+            <div class="contact-details">
+                <div>
+                    <h3>Address</h3>
+                    <p>123 River Road, Idaho Falls, ID 83401, USA</p>
+                </div>
+
+                <div>
+                    <h3>Phone</h3>
+                    <p>+1 208-555-0145</p>
+                </div>
+
+                <div>
+                    <h3>Email</h3>
+                    <p>
+                        <a href="mailto:info@riverrushrafting.com">
+                            info@riverrushrafting.com
+                        </a>
+                    </p>
+                </div>
+            </div>
+
+            <div class="map">
+                <iframe src="https://maps.google.com/maps?q=Idaho%20Falls%20Idaho&t=&z=13&ie=UTF8&iwloc=&output=embed" width="100%" height="300" title="Map showing Idaho Falls location" loading="lazy">
+                </iframe>
+            </div>
+
+        </section>
+
+        <!-- Employee Profiles -->
+        <section class="employees">
+
+            <h2>Meet Our Team</h2>
+
+            <div class="employee-grid">
+
+                <figure>
+                    <img src="images/employee1.jpg" alt="RiverRush company manager">
+                    <figcaption>
+                        Victor Ekwuruibe - Company Manager
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <img src="images/employee2.jpg" alt="RiverRush rafting guide">
+                    <figcaption>
+                        James Anderson - Head Rafting Guide
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <img src="images/employee3.jpg" alt="RiverRush customer service representative">
+                    <figcaption>
+                        Sarah Johnson - Customer Service Manager
+                    </figcaption>
+                </figure>
+
+            </div>
+
+        </section>
+
+        <!-- Contact Form -->
+        <section class="contact-form-section">
+
+            <h2>Send Us a Message</h2>
+
+            <form action="#" method="post">
+
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <label for="fullname">Full Name:</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+
+                </fieldset>
+
+                <fieldset>
+                    <legend>Purpose of Message</legend>
+
+                    <div class="radio-option">
+                        <input type="radio" id="general" name="purpose" value="General Inquiry" required>
+                        <label for="general">General Inquiry</label>
+                    </div>
+
+                    <div class="radio-option">
+                        <input type="radio" id="reservation" name="purpose" value="Reservation Question">
+                        <label for="reservation">Reservation Question</label>
+                    </div>
+
+                    <div class="radio-option">
+                        <input type="radio" id="suggestion" name="purpose" value="Website Suggestion">
+                        <label for="suggestion">Website Suggestion</label>
+                    </div>
+
+                </fieldset>
+
+                <fieldset>
+                    <legend>Your Message</legend>
+
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="6" placeholder="Write your message here..." required></textarea>
+
+                    <div class="newsletter-option">
+                        <input type="checkbox" id="newsletter" name="newsletter" value="yes">
+
+                        <label for="newsletter">
+                            Please subscribe me to the monthly newsletter
+                        </label>
+                    </div>
+
+                </fieldset>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>
+            &copy; 2026 RiverRush Rafting |
+            Victor Chinaza Ekwuruibe
+        </p>
+
+        <nav class="socialmedia">
+            <a href="https://facebook.com">
+                <img src="images/facebook.svg" alt="Facebook">
+            </a>
+
+            <a href="https://instagram.com">
+                <img src="images/instagram-square.svg" alt="Instagram">
+            </a>
+
+            <a href="https://linkedin.com">
+                <img src="images/linkedin.svg" alt="LinkedIn">
+            </a>
+        </nav>
+
+    </footer>
+
+</body>
+
+</html>
