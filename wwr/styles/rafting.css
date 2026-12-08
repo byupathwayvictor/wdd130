@@ -351,3 +351,270 @@ footer {
     }
 
 }
+
+/* HOME PAGE */
+
+/* HERO HEADING */
+.hero h1 {
+    z-index: 1;
+}
+
+/* NEWSLETTER */
+.newsletter {
+    max-width: 700px;
+    margin: 35px auto;
+    padding: 25px;
+    text-align: center;
+    background-color: #f4a261;
+    border-radius: 8px;
+}
+
+.newsletter form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 450px;
+    margin: 20px auto;
+}
+
+.newsletter label {
+    text-align: left;
+    font-weight: bold;
+}
+
+.newsletter input {
+    padding: 12px;
+    border: 1px solid #777;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.newsletter button {
+    padding: 12px;
+    background-color: #055a05;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* HOME CALL TO ACTION */
+.home-cta {
+    text-align: center;
+    padding: 30px;
+    background-color: #264653;
+    color: white;
+}
+
+.home-cta h2 {
+    color: white;
+}
+
+.home-cta a {
+    display: inline-block;
+    margin: 15px;
+    padding: 12px 25px;
+    background-color: #e9c46a;
+    color: #264653;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+/* HOME PAGE GRID */
+
+.home-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 1000px;
+    margin: 35px auto;
+    text-align: center;
+}
+
+.home-grid h2 {
+    grid-column: 1 / -1;
+}
+
+.home-grid img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* NEWSLETTER */
+
+.newsletter {
+    max-width: 700px;
+    margin: 35px auto;
+    padding: 25px;
+    background-color: #f4a261;
+    border-radius: 8px;
+}
+
+.newsletter form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.newsletter input {
+    padding: 12px;
+    border: 1px solid #777;
+    border-radius: 5px;
+}
+
+.newsletter button {
+    padding: 12px;
+    background-color: #055a05;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* CALL TO ACTION */
+
+.home-cta {
+    text-align: center;
+    padding: 30px;
+    background-color: #264653;
+    color: white;
+}
+
+.home-cta h2 {
+    color: white;
+}
+
+.home-cta a {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #e9c46a;
+    color: #264653;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+/* MOBILE DESIGN */
+
+@media screen and (max-width: 650px) {
+    .home-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* HOME GRID */
+.home-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 1000px;
+    margin: 35px auto;
+    text-align: center;
+}
+
+.home-grid h2 {
+    grid-column: 1 / -1;
+}
+
+.home-grid img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* TRIPS PAGE */
+
+.trips-intro {
+    text-align: center;
+    padding: 35px;
+    background-color: #e9c46a;
+}
+
+.trips-intro a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 20px;
+    background-color: #055a05;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.trip-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+.trip {
+    background-color: #f2f2f2;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.trip img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.trip h2 {
+    margin: 15px 0;
+}
+
+.trip-table {
+    max-width: 900px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.trip-table table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.trip-table th,
+.trip-table td {
+    border: 1px solid #777;
+    padding: 12px;
+}
+
+.trip-table th {
+    background-color: #055a05;
+    color: white;
+}
+
+.trip-table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.trip-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.trip img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.trip-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.trip-table th,
+.trip-table td {
+    border: 1px solid #777;
+    padding: 12px;
+}
